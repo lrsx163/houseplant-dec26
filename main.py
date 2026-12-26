@@ -1,9 +1,11 @@
 """Low-Maintenance: one houseplant excuse, written to /output/entry.txt.
 
-The joke turns on contrast: the real plant dies unnoticed while the
-plastic neighbour gets a week of careful watering and praise for being
-low-maintenance. Embarrassment, not thirst, is the stated cause, which
-keeps the excuse in the plant's own wounded voice.
+Entry for the make.fun houseplant one-sentence bounty. The joke turns
+on contrast: the real plant dies unnoticed while the plastic neighbour
+gets a week of careful watering and praise for being low-maintenance.
+Embarrassment, not thirst, is the stated cause, which keeps the excuse
+in the plant's own wounded voice. The README carries the three live
+make.fun badges (bounty, rank, reward) required by the kit check.
 """
 
 import os
