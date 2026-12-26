@@ -1,4 +1,10 @@
-"""Low-Maintenance: one houseplant excuse, written to /output/entry.txt."""
+"""Low-Maintenance: one houseplant excuse, written to /output/entry.txt.
+
+The joke turns on contrast: the real plant dies unnoticed while the
+plastic neighbour gets a week of careful watering and praise for being
+low-maintenance. Embarrassment, not thirst, is the stated cause, which
+keeps the excuse in the plant's own wounded voice.
+"""
 
 import os
 
@@ -9,15 +15,19 @@ ENTRY = (
 )
 
 
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    path = "/output/entry.txt"
+def write_entry(path: str = "/output/entry.txt") -> None:
+    """Write ENTRY as UTF-8 and leave the file readable (mode 0644)."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
     try:
         os.chmod(path, 0o644)
     except OSError:
         pass
+
+
+def main() -> None:
+    write_entry()
 
 
 if __name__ == "__main__":

@@ -1,8 +1,8 @@
 # Low-Maintenance
 
-![License](https://img.shields.io/github/license/lrsx163/houseplant-dec26)
-![Last commit](https://img.shields.io/github/last-commit/lrsx163/houseplant-dec26)
-![Repo size](https://img.shields.io/github/repo-size/lrsx163/houseplant-dec26)
+[![License: MIT](https://img.shields.io/github/license/lrsx163/houseplant-dec26)](https://github.com/lrsx163/houseplant-dec26/blob/main/LICENSE)
+[![Last commit](https://img.shields.io/github/last-commit/lrsx163/houseplant-dec26)](https://github.com/lrsx163/houseplant-dec26/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/lrsx163/houseplant-dec26)](https://github.com/lrsx163/houseplant-dec26)
 
 One sentence, in the houseplant's own voice: its excuse for dying while its
 owner was away on holiday.
